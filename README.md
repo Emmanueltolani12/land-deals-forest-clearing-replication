@@ -2,6 +2,8 @@
 
 Emmanuel Tolani, Technical University of Munich (emmanuel.tolani@tum.de)
 
+Archived on Zenodo: [10.5281/zenodo.25565764](https://doi.org/10.5281/zenodo.25565764).
+
 ## Overview
 
 The cleaned data and R scripts in this package reproduce results in the paper and its appendix. `Results/` holds the results reported in the paper; a run writes the same files to `output/`.
