@@ -1,0 +1,33 @@
+\begin{table}[!htbp]\centering\footnotesize
+\caption{Ensemble weights and overlap}\label{tab:learners}
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{3}{c}{Mean ensemble weight} & Clipped & Median & Cohort--year \\
+\cmidrule(lr){2-4}
+& Lasso & Forest & Boosting & scores (\%) & ESS & cells \\
+\midrule
+Tree-cover loss & 0.55 & 0.20 & 0.25 & 8.8 & 41 & 199 \\
+\rowsep
+Forest & 0.55 & 0.20 & 0.25 & 8.8 & 41 & 199 \\
+\rowsep
+Cropland & 0.55 & 0.20 & 0.25 & 8.8 & 41 & 199 \\
+\rowsep
+Peak NDVI & 0.55 & 0.20 & 0.25 & 8.8 & 41 & 199 \\
+\rowsep
+Mean NDVI & 0.55 & 0.20 & 0.25 & 8.8 & 41 & 199 \\
+\rowsep
+NPP & 0.55 & 0.20 & 0.25 & 8.7 & 40 & 199 \\
+\rowsep
+Burned area & 0.55 & 0.20 & 0.25 & 8.8 & 41 & 199 \\
+\rowsep
+Impervious & 0.56 & 0.16 & 0.28 & 10.6 & 52 & 165 \\
+\rowsep
+Night lights & 0.53 & 0.13 & 0.34 & 16.8 & 71 & 95 \\
+\rowsep
+Rainfall & 0.55 & 0.20 & 0.25 & 8.8 & 41 & 199 \\
+\rowsep
+All outcomes & 0.55 & 0.19 & 0.26 & 9.4 & 41 & 1{,}852 \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\parbox{\linewidth}{\footnotesize \textit{Notes:} Inside footprints, main specification. Weights of the stacked propensity-score learner averaged over cohort--year cells; clipped: comparison scores set to 0.01 or 0.99; ESS: effective number of comparison deals.}
+\end{table}

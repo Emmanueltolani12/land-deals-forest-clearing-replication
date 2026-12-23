@@ -1,0 +1,25 @@
+\begin{table}[!htbp]\centering\footnotesize
+\caption{Identification checks of the clearing effect}\label{tab:ident}
+\begin{tabular}{lccc}
+\toprule
+& Tree-cover loss (pp) & SE & Operating deals \\
+\midrule
+Main specification & 3.56$^{***}$ & (0.98) & 217 \\
+\rowsep
+Covariates fixed before operation & 3.77$^{***}$ & (0.95) & 217 \\
+\rowsep
+Contract concluded by the base year & 4.04$^{***}$ & (1.53) & 123 \\
+\rowsep
+Cohorts 2005--2020, one anticipation year & 3.65$^{***}$ & (1.06) & 211 \\
+\rowsep
+Cohorts 2005--2020, two anticipation years & 4.17$^{***}$ & (1.14) & 211 \\
+\rowsep
+Common deals, dated by the start of operation & 3.74$^{***}$ & (1.37) & 181 \\
+\rowsep
+Common deals, dated by the contract & 2.43 & (1.51) & 181 \\
+\rowsep
+Difference, operation minus contract & 0.96 & (1.56) &  \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\parbox{\linewidth}{\footnotesize \textit{Notes:} Double machine learning, mean effect in years 0--5 inside footprints; every row is a median over ten cross-fitting splits. Difference: median over splits of the difference, with its joint standard error. Operating deals: those in cohorts of at least four deals, which enter the estimate; the last three rows use the same 181 operating deals, whose contract year lies between 2003 and operation and whose cohorts hold at least four deals under both datings. Multiplier-bootstrap standard errors in parentheses. $^{*}$ $p<0.1$, $^{**}$ $p<0.05$, $^{***}$ $p<0.01$.}
+\end{table}

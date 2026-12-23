@@ -1,0 +1,44 @@
+\begin{table}[!htbp]\centering\footnotesize
+\caption{Effects inside footprints and in the surrounding rings}\label{tab:rings}
+\begin{tabular}{lcccc}
+\toprule
+& Baseline & Inside & 0.5--2 km & 2--5 km \\
+& 0.5--2 km & footprint & ring & ring \\
+\midrule
+\multicolumn{5}{l}{\textit{Land cover}} \\
+Tree-cover loss & 2.49 & 3.56$^{***}$ & 0.23 & $-$0.01 \\
+since 2001 (\% of area) &  & (0.98) & (0.36) & (0.35) \\
+\rowsep
+Forest & 56.72 & $-$1.39$^{*}$ & $-$0.23 & $-$0.28 \\
+(\% of area) &  & (0.72) & (0.30) & (0.25) \\
+\rowsep
+Cropland & 9.48 & 0.30 & $-$0.29 & $-$0.25 \\
+(\% of area) &  & (0.43) & (0.21) & (0.16) \\
+\rowsep
+\multicolumn{5}{l}{\textit{Vegetation}} \\
+Peak NDVI & 0.734 & 0.001 & 0.002 & $-$0.001 \\
+ &  & (0.005) & (0.003) & (0.002) \\
+\rowsep
+Mean NDVI & 0.546 & $-$0.001 & 0.000 & $-$0.001 \\
+ &  & (0.003) & (0.002) & (0.002) \\
+\rowsep
+Net primary production & 790.0 & 1.8 & 4.4 & 1.8 \\
+(g C m$^{-2}$) &  & (6.0) & (5.1) & (5.6) \\
+\rowsep
+\multicolumn{5}{l}{\textit{Fire, building and light}} \\
+Burned area & 9.76 & 0.59 & $-$0.39 & $-$0.46 \\
+(\% of area) &  & (1.09) & (0.65) & (0.67) \\
+\rowsep
+Impervious surface & 1.01 & 0.10$^{*}$ & 0.12 & 0.10 \\
+(\% of area) &  & (0.06) & (0.08) & (0.07) \\
+\rowsep
+Night lights & 0.95 & 0.05 & $-$0.11 & $-$0.06 \\
+(digital number) &  & (0.22) & (0.14) & (0.12) \\
+\rowsep
+\multicolumn{5}{l}{\textit{Placebo}} \\
+Rainfall & 1{,}244.1 & $-$2.6 & 3.2 & $-$4.9 \\
+(mm) &  & (12.2) & (13.0) & (13.1) \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\parbox{\linewidth}{\footnotesize \textit{Notes:} Double machine learning, average effect in years 0--5; tree-cover loss and the forest share inside footprints and tree-cover loss in the rings are medians over ten cross-fitting splits, other entries one split. The inner ring starts 0.5 km from the footprint edge; rings exclude the mapped footprints of all deals with a 0.5 km margin. Multiplier-bootstrap standard errors in parentheses. $^{*}$ $p<0.1$, $^{**}$ $p<0.05$, $^{***}$ $p<0.01$.}
+\end{table}

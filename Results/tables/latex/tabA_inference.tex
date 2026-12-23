@@ -1,0 +1,31 @@
+\begin{table}[!htbp]\centering\footnotesize
+\caption{Standard errors of the main effects}\label{tab:inference}
+\begin{tabular}{lcccccc}
+\toprule
+& Effect, & \multicolumn{3}{c}{Standard error} & \multicolumn{2}{c}{\textit{P} value} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}
+& years 0--5 & Bootstrap & Analytic & Country & Bootstrap & Country \\
+\midrule
+Tree-cover loss & 3.56 & 0.98 & 1.04 & 1.30 & <0.001 & 0.006 \\
+\rowsep
+Forest & $-$1.39 & 0.72 & 0.72 & 0.81 & 0.055 & 0.086 \\
+\rowsep
+Cropland & 0.30 & 0.43 & 0.44 & 0.40 & 0.478 & 0.450 \\
+\rowsep
+Peak NDVI & 0.001 & 0.005 & 0.004 & 0.006 & 0.817 & 0.854 \\
+\rowsep
+Mean NDVI & $-$0.001 & 0.003 & 0.003 & 0.004 & 0.769 & 0.804 \\
+\rowsep
+NPP & 1.8 & 6.0 & 6.0 & 5.9 & 0.771 & 0.765 \\
+\rowsep
+Burned area & 0.59 & 1.09 & 1.15 & 1.13 & 0.587 & 0.599 \\
+\rowsep
+Impervious & 0.10 & 0.06 & 0.06 & 0.06 & 0.098 & 0.084 \\
+\rowsep
+Night lights & 0.05 & 0.22 & 0.23 & 0.22 & 0.810 & 0.812 \\
+\rowsep
+Rainfall & $-$2.6 & 12.2 & 13.3 & 13.9 & 0.834 & 0.853 \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\parbox{\linewidth}{\footnotesize \textit{Notes:} Inside footprints. Bootstrap: Mammen multiplier bootstrap of the influence function (999 draws); analytic: influence-function variance; country: clustered by country.}
+\end{table}

@@ -1,0 +1,43 @@
+\begin{table}[!htbp]\centering\footnotesize
+\caption{Data sources}\label{tab:sources}
+\begin{tabular}{p{5.0cm}p{5.2cm}p{1.9cm}p{2.1cm}}
+\toprule
+Variable & Source & Resolution & Years \\
+\midrule
+Deals, contract size, crops, investor, status history & Land Matrix database, accessed 17 August 2026 (\citealp{landmatrix2026}) & Polygon or point & 2000--2026 \\
+\rowsep
+Cropland and forest classes & GLC\_FCS30D (\citealp{zhang2024glc}) & 30 m & 2000--2022 \\
+\rowsep
+Tree-cover loss; tree cover in 2000 & Global Forest Change v1.13 (\citealp{hansen2013}) & 30 m & 2001--2025 (2001--2022 used) \\
+\rowsep
+Impervious surface & GAIA (\citealp{gong2020gaia}) & 30 m & 1985--2018 \\
+\rowsep
+NDVI (mean and peak of 16-day composites) & MODIS MOD13Q1 v061 (\citealp{didan2021mod13}) & 250 m & 2001--2024 \\
+\rowsep
+Net primary production & MODIS MOD17A3HGF v061 (\citealp{running2021mod17}) & 500 m & 2001--2023 \\
+\rowsep
+Burned area & MODIS MCD64A1 v061 (\citealp{giglio2021mcd64}) & 500 m & 2001--2024 \\
+\rowsep
+Night lights & Harmonized DMSP--VIIRS (\citealp{li2020ntl}) & 1 km & 1992--2021 \\
+\rowsep
+Rainfall & CHIRPS daily (\citealp{funk2015}) & 5 km & 1981--2024 \\
+\rowsep
+Biomass carbon density & Biomass carbon maps (\citealp{spawn2020}) & 300 m & 2010 \\
+\rowsep
+Elevation and slope & MERIT DEM (\citealp{yamazaki2017}) & 90 m & Static \\
+\rowsep
+Travel time to cities & Accessibility map (\citealp{weiss2018}) & 1 km & 2015 \\
+\rowsep
+Soil clay, sand and organic carbon & iSDAsoil (\citealp{hengl2021}) & 30 m & Static \\
+\rowsep
+Population density & GPW v4.11 (\citealp{ciesin2018gpw}) & 1 km & 2000 \\
+\rowsep
+Protected areas & WDPA (\citealp{wdpa2026}) & Polygon & Designated by 2002 \\
+\rowsep
+Surface water occurrence & JRC Global Surface Water (\citealp{pekel2016}) & 30 m & 1984--2021 \\
+\rowsep
+Precipitation, evapotranspiration, temperature & TerraClimate (\citealp{abatzoglou2018}) & 4 km & 2000--2002 \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\parbox{\linewidth}{\footnotesize \textit{Notes:} All raster layers are averaged over each footprint and ring in Google Earth Engine.}
+\end{table}

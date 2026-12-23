@@ -1,0 +1,87 @@
+\begin{table}[!htbp]\centering\scriptsize\setlength{\rowsepgap}{1pt}
+\caption{Further checks of the clearing effect}\label{tab:checks}
+\begin{tabular}{lccc}
+\toprule
+& Tree-cover loss (pp) & SE & Operating deals \\
+\midrule
+\multicolumn{4}{l}{\textit{Timing}} \\
+Main specification (median of ten splits) & 3.56$^{***}$ & (0.98) & 217 \\
+\rowsep
+Main specification, first split & 4.19$^{***}$ & (1.06) & 217 \\
+\rowsep
+Anticipation 1 year, cohorts 2005--2020 & 4.73$^{***}$ & (1.21) & 211 \\
+\rowsep
+Anticipation 2 years, cohorts 2005--2020 & 4.96$^{***}$ & (1.25) & 211 \\
+\rowsep
+Anticipation 3 years, cohorts 2005--2020 & 5.28$^{***}$ & (1.37) & 211 \\
+\rowsep
+Treatment dated by the contract year & 2.68$^{***}$ & (1.01) & 224 \\
+\rowsep
+\multicolumn{4}{l}{\textit{Comparison deals}} \\
+Contract concluded by the base year & 4.00$^{***}$ & (1.48) & 123 \\
+\rowsep
+Later-operating deals only & 2.10 & (1.32) & 217 \\
+\rowsep
+Never-operating and post-2020 deals only & 3.00$^{**}$ & (1.45) & 217 \\
+\rowsep
+\multicolumn{4}{l}{\textit{Covariates and learners}} \\
+Covariates fixed before operation only & 3.85$^{***}$ & (0.98) & 217 \\
+\rowsep
+Without reporting-based covariates & 3.94$^{***}$ & (1.00) & 217 \\
+\rowsep
+Seven linear covariates of the benchmark & 3.66$^{***}$ & (0.96) & 217 \\
+\rowsep
+Lasso as the only learner & 8.57$^{***}$ & (2.42) & 217 \\
+\rowsep
+\multicolumn{4}{l}{\textit{Shocks and sample}} \\
+Footprint minus 2--5 km ring & 3.71$^{***}$ & (0.94) & 217 \\
+\rowsep
+Cohorts observed to year 5 (2004--2017) & 3.36$^{***}$ & (1.10) & 175 \\
+\rowsep
+Without former commercial estates & 4.13$^{***}$ & (1.07) & 156 \\
+\rowsep
+Point-located deals only & 1.54$^{*}$ & (0.93) & 98 \\
+\rowsep
+\multicolumn{4}{l}{\textit{Outcome}} \\
+Loss on pixels with tree cover $\geq$30\% in 2000 & 2.92$^{***}$ & (0.92) & 217 \\
+\rowsep
+Loss on pixels with tree cover $\geq$50\% in 2000 & 2.16$^{***}$ & (0.79) & 217 \\
+\rowsep
+Cropland, herbaceous & 0.16 & (0.41) & 217 \\
+\rowsep
+Cropland, tree or shrub cover & 0.00 & (0.01) & 217 \\
+\rowsep
+Cropland, irrigated & 0.16 & (0.14) & 217 \\
+\rowsep
+\multicolumn{4}{l}{\textit{Footprint}} \\
+Outlined deals, outline & 3.40 & (2.40) & 106 \\
+\rowsep
+Outlined deals, disc around reported point & 1.86 & (2.78) & 106 \\
+\rowsep
+Point-located deals, radius cap 2 km & 1.89$^{*}$ & (1.03) & 98 \\
+\rowsep
+Point-located deals, radius cap 5 km & 1.41$^{*}$ & (0.81) & 98 \\
+\rowsep
+\multicolumn{4}{l}{\textit{Common deals, two dates}} \\
+Dated by the start of operation & 4.34$^{***}$ & (1.23) & 181 \\
+\rowsep
+Dated by the contract & 2.44$^{*}$ & (1.37) & 181 \\
+\rowsep
+\multicolumn{4}{l}{\textit{Siting}} \\
+Loss per unit of 2000 tree cover, forested sites & 20.35$^{***}$ & (3.95) & 133 \\
+\rowsep
+Loss per unit of 2000 tree cover, open sites & $-$7.21$^{**}$ & (3.27) & 16 \\
+\rowsep
+Forest $\geq$50\% in the base year & 6.43$^{***}$ & (1.42) & 127 \\
+\rowsep
+Forest $<$50\% in the base year & $-$0.14 & (0.65) & 80 \\
+\rowsep
+Lowest tercile of forest cover in 2001--02 & $-$0.19 & (1.27) & 55 \\
+\rowsep
+Middle tercile & 2.85$^{**}$ & (1.45) & 58 \\
+\rowsep
+Highest tercile & 9.23$^{***}$ & (3.03) & 58 \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\parbox{\linewidth}{\footnotesize \textit{Notes:} Double machine learning, mean effect in years 0--5 inside footprints, one cross-fitting split except the first row. Cropland rows: share of the footprint in the class. Multiplier-bootstrap standard errors in parentheses. $^{*}$ $p<0.1$, $^{**}$ $p<0.05$, $^{***}$ $p<0.01$.}
+\end{table}

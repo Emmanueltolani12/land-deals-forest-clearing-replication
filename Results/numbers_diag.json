@@ -1,0 +1,23 @@
+{
+  "n_treat_est": 217,
+  "n_treat_skipped": 4,
+  "cohorts_skipped": "2003 and 2005",
+  "n_op_contract": 218,
+  "share_op_contract_after_base": 41.743119,
+  "median_op_minus_contract": 2,
+  "n_never_no_contract": 12,
+  "n_late_contract_after_2015": 7,
+  "n_op_startup": 44,
+  "median_op_minus_startup": 2,
+  "n_treat_e0": 217,
+  "n_treat_e3": 206,
+  "n_treat_e5": 175,
+  "n_treat_e8": 135,
+  "n_cohorts_e5": 13,
+  "n_cells_post": 90,
+  "n_cells_low_ess": 2,
+  "cells_low_ess": "2013 cohort in 2015; 2016 cohort in 2017",
+  "post_dml": 4.192802,
+  "post_raw": 3.842777,
+  "post_low_ess_raw": 3.919509
+}

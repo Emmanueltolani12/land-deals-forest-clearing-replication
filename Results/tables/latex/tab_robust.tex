@@ -1,0 +1,31 @@
+\begin{table}[!htbp]\centering\footnotesize
+\caption{Robustness of the effects inside footprints}\label{tab:robust}
+\begin{tabular}{lcccccc}
+\toprule
+& Tree-cover loss & Forest & Cropland & Peak NDVI & Night lights & Operating \\
+& (pp) & (pp) & (pp) & & & deals \\
+\midrule
+Main specification & 3.56$^{***}$ & $-$1.39$^{*}$ & 0.30 & 0.001 & 0.05 & 217 \\
+(median of ten splits) & (0.98) & (0.72) & (0.43) & (0.005) & (0.22) &  \\
+\rowsep
+No anticipation year & 2.57$^{***}$ & $-$0.96$^{*}$ & 0.31 & 0.001 & 0.12 & 217 \\
+ & (0.92) & (0.55) & (0.37) & (0.005) & (0.25) &  \\
+\rowsep
+Adding deals with & 2.93$^{***}$ & $-$1.04 & 0.49 & 0.009$^{**}$ & $-$0.10 & 255 \\
+imputed year & (0.83) & (0.64) & (0.45) & (0.004) & (0.21) &  \\
+\rowsep
+Outlined footprints only & 3.95 & $-$1.82 & $-$0.61 & 0.006 & 0.42 & 106 \\
+ & (2.43) & (1.54) & (1.03) & (0.008) & (0.28) &  \\
+\rowsep
+Overlap with other & 3.55$^{***}$ & $-$1.60$^{**}$ & 0.39 & 0.010$^{*}$ & 0.06 & 201 \\
+deals below 25\% & (0.99) & (0.74) & (0.49) & (0.005) & (0.26) &  \\
+\rowsep
+Callaway--Sant'Anna, & 3.88$^{***}$ & $-$1.01 & 0.42 & 0.002 & 0.24 & 221 \\
+unconditional & (0.99) & (0.81) & (0.57) & (0.005) & (0.18) &  \\
+\rowsep
+Callaway--Sant'Anna, & 3.97$^{***}$ & $-$2.52$^{**}$ & 0.77 & $-$0.003 & 0.13 & 221 \\
+doubly robust & (1.47) & (1.24) & (0.72) & (0.009) & (0.31) &  \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\parbox{\linewidth}{\footnotesize \textit{Notes:} Average effect in years 0--5. Double machine learning rows: tree-cover loss and forest are medians over ten cross-fitting splits, other outcomes one split. Operating deals: those in cohorts that enter the estimate. Multiplier-bootstrap standard errors in parentheses. $^{*}$ $p<0.1$, $^{**}$ $p<0.05$, $^{***}$ $p<0.01$.}
+\end{table}
